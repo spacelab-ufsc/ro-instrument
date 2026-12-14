@@ -1,0 +1,10 @@
+ # Die and package configuration
+DIE: MPFS250TS
+PACKAGE: FCG1152
+DIE_VOLTAGE: 1.0
+PART_RANGE: IND
+SPEED: -1
+
+# DDR configuration
+MSS_DDR: LPDDR4
+MSS_DDR_WIDTH: 32

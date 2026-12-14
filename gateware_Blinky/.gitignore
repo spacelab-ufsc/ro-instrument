@@ -1,0 +1,6 @@
+work/
+build_log.txt
+design_version.yaml
+gateware_scripts/__pycache__/
+bitstream/
+key_store/

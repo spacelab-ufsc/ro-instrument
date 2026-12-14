@@ -1,0 +1,10 @@
+ # Die and package configuration
+DIE: MPFS250T
+PACKAGE: FCVG484
+DIE_VOLTAGE: 1.05
+PART_RANGE: EXT
+SPEED: STD
+
+# DDR configuration
+MSS_DDR: LPDDR4
+MSS_DDR_WIDTH: 32
