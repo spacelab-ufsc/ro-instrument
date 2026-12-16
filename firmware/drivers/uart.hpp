@@ -3,6 +3,7 @@
 
 #include "drivers/gpio.hpp"
 #include <string>
+#include <cstring>
 #include <cstdint>
 #include <cstddef>
 

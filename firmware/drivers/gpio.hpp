@@ -4,6 +4,9 @@
 #include <cstdint>
 #include <cstddef>
 
+#define GNSS_BASE_ADDRESS 0x411000000ULL
+#define GNSS_REGION_SIZE  4096
+
 using namespace std;
 
 class GPIO {

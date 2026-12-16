@@ -1,7 +1,5 @@
 #include "uart.hpp"
 #include <iostream>
-#include <string>
-#include <cstring>
 #include <cerrno>
 #include <stdexcept>
 #include <unistd.h>

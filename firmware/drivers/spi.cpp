@@ -4,10 +4,8 @@
 #include <fcntl.h>
 #include <sys/ioctl.h>
 #include <sys/types.h>
-#include <errno.h>
-#include <string.h>
-
-using namespace std;
+#include <cerrno>
+#include <stdexcept>
 
 SPI::SPI(const string& device) : fd(-1) {
     fd = open(device.c_str(), O_RDWR | O_NOCTTY);
@@ -116,7 +114,7 @@ int SPI::get_max_speed_hz(uint32_t *max_speed_hz) {
         return -1;
     }
 
-    int spi_rd_max_speed = ioctl(fd, SPI_IOC_RD_BITS_PER_WORD, max_speed_hz);
+    int spi_rd_max_speed = ioctl(fd, SPI_IOC_RD_MAX_SPEED_HZ, max_speed_hz);
     if(spi_rd_max_speed == -1) {
         throw runtime_error("Error getting max_speed: " + string(strerror(errno)));
         return -1;

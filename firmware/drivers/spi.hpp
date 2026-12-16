@@ -2,7 +2,11 @@
 #define SPI_HPP
 
 #include <stdint.h>
+#include <string>
+#include <cstring>
 #include <linux/spi/spidev.h>
+
+using namespace std;
 
 class SPI {
     private:

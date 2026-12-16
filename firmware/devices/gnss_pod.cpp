@@ -1,4 +1,4 @@
-#include "devices/gnss_pod.hpp"
+#include "gnss_pod.hpp"
 
 GNSS_POD::GNSS_POD(const string& device) : uart(device){
 }
