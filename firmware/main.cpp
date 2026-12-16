@@ -63,13 +63,13 @@ int main() {
         }
 
         /*I2C i2c("/dev/i2c-1");
-        ESP esp(i2c, 0x50);
+        OBDH obdh(i2c, 0x50);
         cout << "Payload initialized!" << endl;
 
         uint8_t mem_addr = 0x00;
         uint8_t data[8];
 
-        esp.readData(mem_addr, data, sizeof(data));
+        obdh.readData(mem_addr, data, sizeof(data));
         cout << "Received data" << endl;
 
         for(uint8_t byte : data) {
